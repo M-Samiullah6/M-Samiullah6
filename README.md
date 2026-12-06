@@ -36,6 +36,19 @@ Hi! I'm **Muhammad Samiullah**, a Software Engineering student at the **Universi
 
 ## 📫 Connect With Me
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=M-Samiullah6&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Samiullah6&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=M-Samiullah6&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+
+
 [![GitHub](https://img.shields.io/badge/GitHub-M--Samiullah6-181717?style=for-the-badge&logo=github)](https://github.com/M-Samiullah6)
 
 ---
