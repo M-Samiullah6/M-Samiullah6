@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**M-Samiullah6/M-Samiullah6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Muhammad Samiullah 👋
 
-Here are some ideas to get you started:
+### Software Engineering Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Software Engineering student at the University of Central Punjab (UCP), Lahore. I'm interested in programming, problem-solving, and building software applications.
+
+## 🎓 About Me
+
+- 🎓 Software Engineering Student at UCP
+- 💻 Learning Java and Object-Oriented Programming
+- 🌱 Improving my programming and problem-solving skills
+- 🎯 Interested in Software Development
+
+## 💻 Skills & Technologies
+
+- Java
+- C++
+- Object-Oriented Programming (OOP)
+- Git & GitHub
+- IntelliJ IDEA
+
+## 📂 My Projects
+
+I use GitHub to share my programming practice, university assignments, and software projects.
+
+## 📫 Connect With Me
+
+- GitHub: [@M-Samiullah6](https://github.com/M-Samiullah6)
+
+---
+
+⭐ Thanks for visiting my profile!
